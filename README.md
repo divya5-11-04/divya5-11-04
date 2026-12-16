@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="mailto:ddivya.officially@gmail.com"><img src="https://img.shields.io/badge/Email-ddivya.officially%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=7dd3fc&labelColor=0b1020"/></a> <a href="https://www.linkedin.com/in/divya-ji4"><img src="https://img.shields.io/badge/LinkedIn-divya--ji4-0f172a?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=0b1020"/></a> <a href="https://divya5-11-04.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-visit-0f172a?style=for-the-badge&logo=googlechrome&logoColor=7dd3fc&labelColor=0b1020"/></a> <img src="https://img.shields.io/badge/Open_to-AI%2FML_internships_·_2027_grad_roles-0f172a?style=for-the-badge&labelColor=0b1020&color=134e4a"/>
+<a href="mailto:ddivya.officially@gmail.com"><img src="https://img.shields.io/badge/Email-ddivya.officially%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=7dd3fc&labelColor=0b1020"/></a> <a href="https://www.linkedin.com/in/divya-ji4"><img src="https://img.shields.io/badge/LinkedIn-divya--ji4-0f172a?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=0b1020"/></a> <a href="https://divya5-11-04.github.io/divya-portfolio/"><img src="https://img.shields.io/badge/Portfolio-visit-0f172a?style=for-the-badge&logo=googlechrome&logoColor=7dd3fc&labelColor=0b1020"/></a> <img src="https://img.shields.io/badge/Open_to-AI%2FML_internships_·_2027_grad_roles-0f172a?style=for-the-badge&labelColor=0b1020&color=134e4a"/>
 
 </div>
 
