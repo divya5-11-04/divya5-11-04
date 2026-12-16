@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24" role="presentation">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <style>.p{fill:#a78bfa;animation:m 5s ease-in-out infinite alternate}@keyframes m{from{transform:translateX(-380px)}to{transform:translateX(380px)}}</style>
+  </defs>
+  <rect x="0" y="11" width="1000" height="2" fill="url(#g)"/>
+  <circle class="p" cx="500" cy="12" r="4"/>
+</svg>

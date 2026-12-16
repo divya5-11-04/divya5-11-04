@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Divya Monga, AI and robotics engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#101a3a"/>
+      <stop offset="1" stop-color="#0a2a3a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#34d399"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <style>
+      .t{font-family:'Segoe UI',Inter,system-ui,-apple-system,sans-serif}
+      .m{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+      .node{fill:#38bdf8;animation:pulse 3s ease-in-out infinite}
+      .n2{animation-delay:.6s}.n3{animation-delay:1.2s}.n4{animation-delay:1.8s}.n5{animation-delay:2.4s}
+      @keyframes pulse{0%,100%{opacity:.25;r:3}50%{opacity:1;r:5}}
+      .flow{stroke:#38bdf8;stroke-width:1.5;fill:none;stroke-dasharray:6 10;animation:dash 4s linear infinite;opacity:.55}
+      @keyframes dash{to{stroke-dashoffset:-160}}
+      .fade{opacity:0;animation:in 1.2s ease-out forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.7s}.d3{animation-delay:1.2s}
+      @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#grid)" opacity=".55"/>
+
+  <!-- signal-flow network on the right: sensor -> model -> agent -> action -->
+  <path class="flow" d="M720 70 C780 70 790 140 850 140 S930 210 960 230"/>
+  <path class="flow" d="M700 230 C770 230 790 140 850 140"/>
+  <path class="flow" d="M850 140 C900 140 920 80 965 70"/>
+  <circle class="node" cx="720" cy="70" r="4"/>
+  <circle class="node n2" cx="700" cy="230" r="4"/>
+  <circle class="node n3" cx="850" cy="140" r="4"/>
+  <circle class="node n4" cx="960" cy="230" r="4"/>
+  <circle class="node n5" cx="965" cy="70" r="4"/>
+
+  <g class="fade d1">
+    <text class="m" x="60" y="78" font-size="16" fill="#64748b">// robotics &amp; ai engineering · thapar institute</text>
+  </g>
+  <g class="fade d2">
+    <text class="t" x="56" y="150" font-size="64" font-weight="800" fill="url(#name)">Divya Monga</text>
+  </g>
+  <g class="fade d3">
+    <text class="t" x="60" y="198" font-size="24" fill="#e2e8f0">I build AI systems that act in the real world,</text>
+    <text class="t" x="60" y="230" font-size="24" fill="#e2e8f0">and the guardrails that make them safe to trust.</text>
+    <text class="m" x="60" y="268" font-size="15" fill="#7dd3fc">agents · llm evaluation · computer vision · industrial ml · ros 2</text>
+  </g>
+</svg>
